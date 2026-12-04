@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "titre": "L'Alchimiste",
+    "auteur": "Paulo Coelho",
+    "categorie": "Roman",
+    "annee_publication": 1988,
+    "disponible": true
+  },
+  {
+    "id": 2,
+    "titre": "Clean Code",
+    "auteur": "Robert C. Martin",
+    "categorie": "Informatique",
+    "annee_publication": 2008,
+    "disponible": false
+  },
+  {
+    "id": 3,
+    "titre": "Sapiens",
+    "auteur": "Yuval Noah Harari",
+    "categorie": "Histoire",
+    "annee_publication": 2011,
+    "disponible": true
+  },
+  {
+    "id": 4,
+    "titre": "Atomic Habits",
+    "auteur": "James Clear",
+    "categorie": "Développement personnel",
+    "annee_publication": 2018,
+    "disponible": true
+  },
+  {
+    "id": 5,
+    "titre": "Python Crash Course",
+    "auteur": "Eric Matthes",
+    "categorie": "Informatique",
+    "annee_publication": 2015,
+    "disponible": false
+  }
+]
